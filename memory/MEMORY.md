@@ -9,4 +9,5 @@ server tells every other project to read it before using the `instagram` tools.
 - [Work independently](feedback-work-independently.md) — with Chrome access, do the steps yourself; only hand back what's truly blocked
 - [Secrets](feedback-secrets.md) — tokens in .env AND OneDrive api_keys.txt; never print them or that file
 - [Talk to Tal](feedback-talk-to-tal.md) — English in chat, Hebrew drafts in a TextEdit .txt, full absolute paths
+- [Reading DMs](reference-dm-reading.md) — full history + media via API paging, groups/voice notes need the browser, account-switch logout risk
 - [Meta setup](reference-meta-setup.md) — app, portfolio, Unified-login tokens, how to add an account, known Meta quirks
