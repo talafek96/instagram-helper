@@ -14,14 +14,15 @@ Learned 2026-11-26 (read-only catch-up on two cosplayer chats).
   CDN, curl-able directly). `is_unsupported: true` = voice notes, shared posts/reels/stories:
   API can't return them, the browser can.
 - Group chats are NOT returned by the API at all. Use the browser for groups.
-- That per-message fetch is what tripped the (#4) rate limit (~100 calls). Fetch only the empty
-  messages you need.
+- That per-message fetch is what tripped the (#4) rate limit (~100 calls), and it was still
+  limited 1h+ later (2026-11-27). Fetch only the specific empty messages you need, and record
+  the attachment URLs the first time.
 - API times are UTC; Israel is UTC+2 in winter (UTC+3 in summer).
 
 **Browser (instagram.com/direct):**
 - Switching accounts in the web inbox ("<account> v" menu) logged Instagram out entirely on the
-  way back (2026-11-26); Tal had to log in again. Prefer the API; if the browser is needed, check
-  which account is active first and avoid switching if possible.
+  way back (2026-11-26); Tal had to log in again. **Never switch accounts on the web.** The web
+  session is on @talafek96, so business-account chats are reachable only through the API.
 - The thread scroller is `flex-direction: column-reverse`: load history with
   `s.scrollTop = -s.scrollHeight` in a loop. Rows are virtualized: walk down in steps and collect
   per child index. Sender = text after "React to message from ".
