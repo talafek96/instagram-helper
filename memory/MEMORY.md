@@ -11,3 +11,4 @@ server tells every other project to read it before using the `instagram` tools.
 - [Talk to Tal](feedback-talk-to-tal.md) — English in chat, Hebrew drafts in a TextEdit .txt, full absolute paths
 - [Reading DMs](reference-dm-reading.md) — full history + media via API paging, groups/voice notes need the browser, account-switch logout risk
 - [Meta setup](reference-meta-setup.md) — app, portfolio, Unified-login tokens, how to add an account, known Meta quirks
+- [Identify cosplayers](reference-identify-cosplayers.md) — match a shot cosplay to a handle: DM dump grep, followers list caveats, profile checks
