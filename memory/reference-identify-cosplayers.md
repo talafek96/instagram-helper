@@ -19,3 +19,9 @@ Learned 2026-12-10 (matching Nomzy Wed cosplays to handles).
    returns HTML whose `og:description` gives display name + counts. Post grid `img.alt` gives dates,
    tags and often captions (good for "who cosplayed X with whom").
 5. Private profiles: only bio + avatar + who they follow (via other people's lists) are visible.
+6. **Check if a handle spelling exists:** `fetch('/<handle>/')` returns 200 either way; a real
+   account has `og:description` with "N Followers ... (@handle)", a non-existent one only has the
+   bare title "Instagram". Batch several spellings in one JS call (2026-12-11).
+7. **Check the tracker/contract first** when the caller has photoslots data: pre-booked people
+   wrote their handles there (often with typos), so it beats guessing from DMs.
+8. `get_mentions` fails under Unified login (Graph error 100/33 on the IG user id): don't rely on it.
