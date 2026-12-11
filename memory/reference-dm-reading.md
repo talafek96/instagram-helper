@@ -21,8 +21,12 @@ Learned 2026-11-26 (read-only catch-up on two cosplayer chats).
 
 **Browser (instagram.com/direct):**
 - Switching accounts in the web inbox ("<account> v" menu) logged Instagram out entirely on the
-  way back (2026-11-26); Tal had to log in again. **Never switch accounts on the web.** The web
-  session is on @talafek96, so business-account chats are reachable only through the API.
+  way back (2026-11-26); Tal had to log in again. **Never switch accounts on the web.** Check which
+  account the inbox header shows: as of 2026-12-11 the web session is on @through_tals_lens
+  (business chats readable in the browser; @talafek96 chats then only via the API).
+- Shared posts (API `is_unsupported`): open the thread, click the post card; the tab URL becomes
+  the post permalink `/p/<code>/`. For a public post, `curl -L "https://www.instagram.com/p/<code>/media/?size=l"`
+  returns the full-res JPEG (1080 px wide) without login. In-page img is only ~572 px.
 - The thread scroller is `flex-direction: column-reverse`: load history with
   `s.scrollTop = -s.scrollHeight` in a loop. Rows are virtualized: walk down in steps and collect
   per child index. Sender = text after "React to message from ".
